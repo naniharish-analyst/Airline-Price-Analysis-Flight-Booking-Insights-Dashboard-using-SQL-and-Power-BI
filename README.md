@@ -1,0 +1,2 @@
+# Airline-Price-Analysis-Flight-Booking-Insights-Dashboard-using-SQL-and-Power-BI
+Airline Flight Price Analysis using SQL and Power BI. Analyzed flight prices, airlines, travel classes, stops, departure times, popular routes, and booking trends. Used SQL queries for data analysis and developed an interactive Power BI dashboard to identify pricing patterns and generate meaningful business insights.
